@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5061/dryad.1k84r",
-      "URL": "https://doi.org/10.5061/dryad.1k84r"
+      "URL": "https://doi.org/10.5061/dryad.1k84r",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -34,5 +35,5 @@
   "EthicsApprovals": [
     "The experiment was conducted according to the principles expressed in the Declaration of Helsinki (www.wma.net/en/20activities/10ethics/10helsinki) and it was approved by the Ethics Commission of the Canton Valais (Switzerland)."
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

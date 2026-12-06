@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - Pinned SourceDatasets[0].Version to '1' (Dryad 10.5061/dryad.1k84r), added CC0-1.0 LICENSE, reconciled DB1/DB2/DB3 channel counts against Atzori et al. (2014, doi:10.1038/sdata.2014.53), and added 4-file derivatives/neuralreport/ QC with report.html tracked directly in git.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
