@@ -1,0 +1,45 @@
+{
+  "onset": {
+    "Description": "Time of the first sample of the label segment, from the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the label segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Movement name or code as documented upstream",
+    "Levels": {
+      "exerciseB_code01": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 1 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code02": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 2 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code03": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 3 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code04": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 4 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code05": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 5 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code06": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 6 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code07": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 7 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code08": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 8 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code09": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 9 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code10": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 10 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code11": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 11 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code12": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 12 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code13": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 13 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code14": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 14 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code15": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 15 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code16": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 16 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseB_code17": "Exercise B: 8 isometric and isotonic hand configurations and 9 basic movements of the wrist; movement code 17 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream"
+    }
+  },
+  "value": {
+    "Description": "Integer code of the label vector (the code stored in the upstream file)"
+  },
+  "repetition": {
+    "Description": "Repetition counter of the label (rerepetition for restimulus, repetition for stimulus) at the first sample of the segment; n/a when the file has no such counter"
+  },
+  "label_source": {
+    "Description": "Which upstream label vector the event comes from",
+    "Levels": {
+      "restimulus": "label vector whose movement duration was refined a posteriori to correspond to the real movement (upstream `restimulus`)",
+      "stimulus": "label vector as the movement was cued on the screen (upstream `stimulus`)"
+    }
+  }
+}

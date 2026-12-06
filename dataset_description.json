@@ -1,0 +1,38 @@
+{
+  "Name": "Data from: Electromyography data for non-invasive naturally controlled robotic hand prostheses",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Atzori, Manfredo",
+    "Gijsberts, Arjan",
+    "Castellini, Claudio",
+    "Caputo, Barbara",
+    "Mittaz Hager, Anne-Gabrielle",
+    "Elsig, Simone",
+    "Giatsidis, Giorgio",
+    "Bassetto, Franco",
+    "Müller, Henning"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5061/dryad.1k84r",
+      "URL": "https://doi.org/10.5061/dryad.1k84r"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/sdata.2014.53",
+    "https://doi.org/10.5061/dryad.1k84r"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR NinaPro BIDS-EMG conversion",
+      "Description": "Deterministic conversion of the upstream MATLAB files to BIDS-EMG (24-bit BDF, channels.tsv, events.tsv, participants.tsv); signal values are preserved to within the quantisation step of the 24-bit BDF files; units are n/a where upstream states none. Code: lanes/ninapro/bin of the NEMAR digestion framework campaign."
+    }
+  ],
+  "HowToAcknowledge": "Please cite the Dryad record https://doi.org/10.5061/dryad.1k84r and the data descriptor https://doi.org/10.1038/sdata.2014.53.",
+  "EthicsApprovals": [
+    "The experiment was conducted according to the principles expressed in the Declaration of Helsinki (www.wma.net/en/20activities/10ethics/10helsinki) and it was approved by the Ethics Commission of the Canton Valais (Switzerland)."
+  ],
+  "Version": "1.0.1"
+}

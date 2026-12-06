@@ -1,0 +1,33 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG01	EMG	n/a	n/a	n/a	sEMG, column 1 of 10: electrode 1 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG02	EMG	n/a	n/a	n/a	sEMG, column 2 of 10: electrode 2 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG03	EMG	n/a	n/a	n/a	sEMG, column 3 of 10: electrode 3 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG04	EMG	n/a	n/a	n/a	sEMG, column 4 of 10: electrode 4 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG05	EMG	n/a	n/a	n/a	sEMG, column 5 of 10: electrode 5 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG06	EMG	n/a	n/a	n/a	sEMG, column 6 of 10: electrode 6 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG07	EMG	n/a	n/a	n/a	sEMG, column 7 of 10: electrode 7 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG08	EMG	n/a	n/a	n/a	sEMG, column 8 of 10: electrode 8 of 8 equally spaced around the forearm at the height of the radio-humeral joint. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG09	EMG	n/a	n/a	n/a	sEMG, column 9 of 10: electrode on the main activity spot of the flexor digitorum superficialis. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+EMG10	EMG	n/a	n/a	n/a	sEMG, column 10 of 10: electrode on the main activity spot of the extensor digitorum superficialis. the electrode's amplified, band-pass-filtered, RMS-rectified output as sampled by the acquisition board (not raw sEMG)	100	good	n/a
+GLOVE01	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 1 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE02	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 2 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE03	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 3 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE04	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 4 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE05	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 5 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE06	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 6 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE07	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 7 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE08	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 8 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE09	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 9 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE10	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 10 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE11	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 11 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE12	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 12 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE13	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 13 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE14	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 14 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE15	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 15 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE16	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 16 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE17	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 17 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE18	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 18 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE19	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 19 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE20	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 20 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE21	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 21 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a
+GLOVE22	MISC	n/a	n/a	n/a	uncalibrated Cyberglove sensor 22 of 22 (raw sensor signal, expected proportional to a joint angle; unit not stated upstream)	100	good	n/a

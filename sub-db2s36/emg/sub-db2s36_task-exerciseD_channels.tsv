@@ -1,0 +1,61 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG01	EMG	n/a	n/a	n/a	sEMG, column 1 of 12: electrode 1 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG02	EMG	n/a	n/a	n/a	sEMG, column 2 of 12: electrode 2 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG03	EMG	n/a	n/a	n/a	sEMG, column 3 of 12: electrode 3 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG04	EMG	n/a	n/a	n/a	sEMG, column 4 of 12: electrode 4 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG05	EMG	n/a	n/a	n/a	sEMG, column 5 of 12: electrode 5 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG06	EMG	n/a	n/a	n/a	sEMG, column 6 of 12: electrode 6 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG07	EMG	n/a	n/a	n/a	sEMG, column 7 of 12: electrode 7 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG08	EMG	n/a	n/a	n/a	sEMG, column 8 of 12: electrode 8 of 8 equally spaced around the forearm at the height of the radio-humeral joint. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG09	EMG	n/a	n/a	n/a	sEMG, column 9 of 12: electrode on the main activity spot of the flexor digitorum superficialis. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG10	EMG	n/a	n/a	n/a	sEMG, column 10 of 12: electrode on the main activity spot of the extensor digitorum superficialis. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG11	EMG	n/a	n/a	n/a	sEMG, column 11 of 12: electrode on the main activity spot of the biceps brachii. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+EMG12	EMG	n/a	n/a	n/a	sEMG, column 12 of 12: electrode on the main activity spot of the triceps brachii. Delsys Trigno electrode; 50 Hz power-line interference (and harmonics) removed with a Hampel filter by the database authors	2000	good	n/a
+ACC01	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 1 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC02	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 2 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC03	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 3 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC04	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 4 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC05	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 5 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC06	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 6 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC07	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 7 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC08	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 8 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC09	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 9 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC10	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 10 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC11	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 11 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC12	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 12 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC13	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 13 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC14	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 14 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC15	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 15 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC16	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 16 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC17	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 17 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC18	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 18 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC19	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 19 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC20	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 20 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC21	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 21 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC22	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 22 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC23	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 23 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC24	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 24 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC25	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 25 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC26	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 26 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC27	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 27 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC28	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 28 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC29	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 29 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC30	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 30 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC31	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 31 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC32	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 32 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC33	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 33 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC34	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 34 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC35	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 35 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+ACC36	ACCEL	n/a	n/a	n/a	three-axes accelerometer data of the electrodes, column 36 of 36 (axis and electrode order of the columns is not documented upstream)	2000	good	n/a
+FORCE01	MISC	n/a	n/a	n/a	force recorded with the Finger-Force Linear Sensor during exercise D, column 1 of 6 (unit not stated upstream; calibration values are in the upstream forcecal variable, not converted)	2000	good	n/a
+FORCE02	MISC	n/a	n/a	n/a	force recorded with the Finger-Force Linear Sensor during exercise D, column 2 of 6 (unit not stated upstream; calibration values are in the upstream forcecal variable, not converted)	2000	good	n/a
+FORCE03	MISC	n/a	n/a	n/a	force recorded with the Finger-Force Linear Sensor during exercise D, column 3 of 6 (unit not stated upstream; calibration values are in the upstream forcecal variable, not converted)	2000	good	n/a
+FORCE04	MISC	n/a	n/a	n/a	force recorded with the Finger-Force Linear Sensor during exercise D, column 4 of 6 (unit not stated upstream; calibration values are in the upstream forcecal variable, not converted)	2000	good	n/a
+FORCE05	MISC	n/a	n/a	n/a	force recorded with the Finger-Force Linear Sensor during exercise D, column 5 of 6 (unit not stated upstream; calibration values are in the upstream forcecal variable, not converted)	2000	good	n/a
+FORCE06	MISC	n/a	n/a	n/a	force recorded with the Finger-Force Linear Sensor during exercise D, column 6 of 6 (unit not stated upstream; calibration values are in the upstream forcecal variable, not converted)	2000	good	n/a
+ACTIVATION01	MISC	n/a	n/a	n/a	column 1 of 6 of the `activation` variable: present in the file, not documented upstream	2000	good	n/a
+ACTIVATION02	MISC	n/a	n/a	n/a	column 2 of 6 of the `activation` variable: present in the file, not documented upstream	2000	good	n/a
+ACTIVATION03	MISC	n/a	n/a	n/a	column 3 of 6 of the `activation` variable: present in the file, not documented upstream	2000	good	n/a
+ACTIVATION04	MISC	n/a	n/a	n/a	column 4 of 6 of the `activation` variable: present in the file, not documented upstream	2000	good	n/a
+ACTIVATION05	MISC	n/a	n/a	n/a	column 5 of 6 of the `activation` variable: present in the file, not documented upstream	2000	good	n/a
+ACTIVATION06	MISC	n/a	n/a	n/a	column 6 of 6 of the `activation` variable: present in the file, not documented upstream	2000	good	n/a

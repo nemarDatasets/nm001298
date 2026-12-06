@@ -1,0 +1,21 @@
+{
+  "TaskName": "exerciseC",
+  "SamplingFrequency": 2000.0,
+  "RecordingDuration": 1243.0,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGChannelCount": 12,
+  "MiscChannelCount": 60,
+  "Manufacturer": "Delsys",
+  "ManufacturersModelName": "Trigno Wireless EMG",
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "Hampel filter": {
+      "Description": "50 Hz power-line interference and harmonics removed from the Delsys sEMG by the database authors (Atzori et al. 2014)"
+    }
+  },
+  "EMGPlacementSchemeDescription": "12 active double-differential electrodes: 8 equally spaced around the forearm at the height of the radio-humeral joint, 2 on the main activity spots of the flexor and extensor digitorum superficialis, 2 on those of the biceps brachii and triceps brachii (upstream instruction page).",
+  "TaskDescription": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions) (Atzori et al. 2014, Fig. 2)"
+}

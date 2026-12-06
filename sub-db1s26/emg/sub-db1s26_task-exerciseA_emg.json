@@ -1,0 +1,22 @@
+{
+  "TaskName": "exerciseA",
+  "SamplingFrequency": 100.0,
+  "RecordingDuration": 1016.0,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGChannelCount": 10,
+  "MiscChannelCount": 22,
+  "Manufacturer": "Otto Bock",
+  "ManufacturersModelName": "MyoBock 13E200",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "MyoBock 13E200 electrode": {
+      "Description": "amplified, band-pass filtered and root-mean-square (RMS) rectified by the electrode; pass band and RMS window not stated upstream"
+    }
+  },
+  "EMGPlacementSchemeDescription": "10 electrodes: 8 equally spaced around the forearm at the height of the radio-humeral joint, 1 on the main activity spot of the flexor digitorum superficialis, 1 on that of the extensor digitorum superficialis.",
+  "TaskDescription": "Exercise A: 12 basic movements of the fingers (Atzori et al. 2014, Fig. 2)"
+}

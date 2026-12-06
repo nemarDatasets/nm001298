@@ -1,0 +1,50 @@
+{
+  "participant_id": {
+    "Description": "sub-db1sNN / sub-db2sNN / sub-db3sNN: subject NN of NinaPro database 1 / 2 / 3 (numbers restart at 1 in each database; they are three different groups of people)."
+  },
+  "database": {
+    "Description": "NinaPro database the subject belongs to (DB1, DB2: intact subjects; DB3: trans-radial amputees)."
+  },
+  "hand": {
+    "Description": "Column `Hand` of the upstream subject table (DB1, DB2)."
+  },
+  "amputated_hand": {
+    "Description": "Column `Amputated Hand` of the upstream DB3 subject table."
+  },
+  "handedness": {
+    "Description": "Column `Laterality` of the upstream subject tables (text as published)."
+  },
+  "sex": {
+    "Description": "Column `Gender` of the upstream DB1/DB2 tables (text as published; DB3 table has no such column)."
+  },
+  "age": {
+    "Description": "Age as published in the upstream table.",
+    "Units": "years"
+  },
+  "height_cm": {
+    "Description": "Height as published in the upstream table.",
+    "Units": "cm"
+  },
+  "weight_kg": {
+    "Description": "Weight as published in the upstream table.",
+    "Units": "kg"
+  },
+  "amputation_cause": {
+    "Description": "Column `Reason for the Amputation` of the upstream DB3 table."
+  },
+  "dash_score": {
+    "Description": "Column `DASH Score` of the upstream DB3 table."
+  },
+  "cosmetic_prosthesis_use_years": {
+    "Description": "Column `Use of cosmetic prosthesis (Years)` of the upstream DB3 table.",
+    "Units": "years"
+  },
+  "kinematic_prosthesis_use_years": {
+    "Description": "Column `Use of kinematic prosthesis (Years)` of the upstream DB3 table.",
+    "Units": "years"
+  },
+  "myoelectric_prosthesis_use_years": {
+    "Description": "Column `Use of myoelectric prosthesis (Years)` of the upstream DB3 table.",
+    "Units": "years"
+  }
+}

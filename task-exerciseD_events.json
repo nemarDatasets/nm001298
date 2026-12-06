@@ -1,0 +1,37 @@
+{
+  "onset": {
+    "Description": "Time of the first sample of the label segment, from the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the label segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Movement name or code as documented upstream",
+    "Levels": {
+      "exerciseD_code01": "Force pattern, code 1 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code02": "Force pattern, code 2 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code04": "Force pattern, code 4 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code06": "Force pattern, code 6 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code08": "Force pattern, code 8 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code09": "Force pattern, code 9 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code16": "Force pattern, code 16 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code32": "Force pattern, code 32 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)",
+      "exerciseD_code40": "Force pattern, code 40 as stored in the file; Exercise D: 9 force patterns; no text name for the pattern upstream (pictured in Atzori et al. 2014 Fig. 2)"
+    }
+  },
+  "value": {
+    "Description": "Integer code of the label vector (the code stored in the upstream file)"
+  },
+  "repetition": {
+    "Description": "Repetition counter of the label (rerepetition for restimulus, repetition for stimulus) at the first sample of the segment; n/a when the file has no such counter"
+  },
+  "label_source": {
+    "Description": "Which upstream label vector the event comes from",
+    "Levels": {
+      "restimulus": "label vector whose movement duration was refined a posteriori to correspond to the real movement (upstream `restimulus`)",
+      "stimulus": "label vector as the movement was cued on the screen (upstream `stimulus`)"
+    }
+  }
+}

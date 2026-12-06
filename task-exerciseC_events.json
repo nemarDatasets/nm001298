@@ -1,0 +1,68 @@
+{
+  "onset": {
+    "Description": "Time of the first sample of the label segment, from the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the label segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Movement name or code as documented upstream",
+    "Levels": {
+      "exerciseC_code01": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 1 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code02": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 2 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code03": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 3 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code04": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 4 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code05": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 5 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code06": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 6 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code07": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 7 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code08": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 8 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code09": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 9 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code10": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 10 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code11": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 11 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code12": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 12 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code13": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 13 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code14": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 14 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code15": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 15 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code16": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 16 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code17": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 17 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code18": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 18 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code19": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 19 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code20": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 20 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code21": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 21 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code22": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 22 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code23": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 23 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code24": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 24 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code25": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 25 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code26": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 26 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code27": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 27 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code28": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 28 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code29": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 29 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code30": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 30 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code31": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 31 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code32": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 32 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code33": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 33 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code34": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 34 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code35": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 35 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code36": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 36 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code37": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 37 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code38": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 38 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code39": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 39 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream",
+      "exerciseC_code40": "Exercise C: 23 grasping and functional movements (everyday objects are presented to the subject for grasping, in order to mimic daily-life actions); movement code 40 as stored in the file; the movement is pictured in Atzori et al. 2014 Fig. 2, no text name upstream"
+    }
+  },
+  "value": {
+    "Description": "Integer code of the label vector (the code stored in the upstream file)"
+  },
+  "repetition": {
+    "Description": "Repetition counter of the label (rerepetition for restimulus, repetition for stimulus) at the first sample of the segment; n/a when the file has no such counter"
+  },
+  "label_source": {
+    "Description": "Which upstream label vector the event comes from",
+    "Levels": {
+      "restimulus": "label vector whose movement duration was refined a posteriori to correspond to the real movement (upstream `restimulus`)",
+      "stimulus": "label vector as the movement was cued on the screen (upstream `stimulus`)"
+    }
+  }
+}
