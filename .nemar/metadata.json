@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Electromyography data for non-invasive naturally controlled robotic hand prostheses",
+  "description": "A BIDS-EMG derivative conversion of the NinaPro databases 1-3, comprising surface electromyography recorded together with hand kinematics from a data glove, inertial signals and finger-force signals during hand movements. It covers 78 participants (27 intact subjects in DB1, 40 intact subjects in DB2 and 11 trans-radial amputees in DB3), with 234 recordings totalling about 71.7 hours. The data support research on naturally controlled robotic hand prostheses and on gesture recognition from sEMG.",
+  "methods_description": "Participants performed up to four exercise sets (A-D) covering finger movements, isometric and isotonic hand configurations, wrist movements, grasping and functional movements, and force patterns. DB1 used 10 Otto Bock MyoBock electrodes (RMS-rectified, 100 Hz). DB2 and DB3 used 12 Delsys Trigno electrodes sampled at 2 kHz with accelerometers, plus a Cyberglove, inclinometers and, in Exercise D, a finger-force sensor. Upstream MATLAB files were converted to BIDS-EMG as 24-bit BDF files with events derived from the stimulus and restimulus labels.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Atzori, Manfredo": {},
     "Gijsberts, Arjan": {},
@@ -12,6 +17,31 @@
     "Bassetto, Franco": {},
     "Müller, Henning": {}
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "prosthetics"
+    },
+    {
+      "term": "robotic hand"
+    },
+    {
+      "term": "hand gesture recognition"
+    },
+    {
+      "term": "amputees"
+    },
+    {
+      "term": "NinaPro"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.1k84r",
@@ -34,53 +64,21 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Electromyography data for non-invasive naturally controlled robotic hand prostheses",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "52.97 GB (235 files)"
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-EMG derivative conversion of the NinaPro databases 1-3, containing surface electromyography recorded together with hand kinematics (data glove), inertial and finger-force signals during hand movements. It covers 78 participants (27 intact subjects in DB1, 40 intact subjects in DB2, and 11 trans-radial amputees in DB3) across 234 recordings and about 71.7 hours of data. The dataset supports research on naturally controlled robotic hand prostheses and gesture recognition.",
-  "methods_description": "Participants performed up to four exercise sets (A-D) covering finger movements, isometric and isotonic hand configurations, wrist movements, grasping and functional movements, and force patterns. DB1 used 10 Otto Bock MyoBock electrodes (RMS envelopes, 100 Hz). DB2 and DB3 used 12 Delsys Trigno electrodes at 2 kHz with accelerometers. Cyberglove, inclinometer and finger-force sensors were also recorded. Upstream MATLAB files were converted to 24-bit BDF with events derived from the stimulus and restimulus label vectors.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "Prostheses and Implants",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019736"
-    },
-    {
-      "term": "Amputees",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000674"
-    },
-    {
-      "term": "hand movements"
-    },
-    {
-      "term": "NinaPro"
-    },
-    {
-      "term": "data glove"
-    }
-  ],
-  "source_hash": "7e0f6a1199171bb1d6e4ac5776b711f087f4ea2fa61933fb2d74fa775e5e690b"
+  "source_hash": "9a0879865b1d6d67bc14aa089fe2df517cd1116f1b099761666eb23f9bec94be"
 }
