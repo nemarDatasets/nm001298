@@ -35,5 +35,6 @@
   "EthicsApprovals": [
     "The experiment was conducted according to the principles expressed in the Declaration of Helsinki (www.wma.net/en/20activities/10ethics/10helsinki) and it was approved by the Ethics Commission of the Canton Valais (Switzerland)."
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001298"
 }
